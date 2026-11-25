@@ -33,7 +33,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'Introduction', link: '/decoder/docs/introduction' },
       { text: 'Tutorials', link: '/decoder/docs/setup-simple-rtlsdr' },
-      { text: 'Buy Transponders', link: '/decoder/docs/purchase-transponder' }
+      { text: 'Transponders', link: '/decoder/docs/purchase-transponder' }
     ],
 
     sidebar: [
@@ -53,6 +53,8 @@ export default defineConfig({
         text: 'Software',
         items: [
           { text: 'LapBeeps', link: '/decoder/docs/scoring-lapbeeps' },
+          { text: 'RaceLyx', link: '/decoder/docs/scoring-racelyx' },
+          { text: 'RallyGate', link: '/decoder/docs/scoring-rallygate' },
           { text: 'RCGTiming', link: '/decoder/docs/scoring-rcgtiming' },
           { text: 'TrackTiming', link: '/decoder/docs/scoring-tracktiming' },
           { text: 'ZRound', link: '/decoder/docs/scoring-zround' }
