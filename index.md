@@ -3,7 +3,7 @@
 layout: home
 title: "Open-Source RC Lap Timing System for Clubs and DIY Tracks | OpenStint"
 titleTemplate: false
-description: "Build a complete RC lap timing system for about $65 from an RTL-SDR, a wire loop and free software. Works with OpenStint, RC3, RC4, MRT and Vostok transponders."
+description: "Build a complete RC lap timing system from an RTL-SDR, a wire loop and free software. Works with OpenStint, RC3, RC4, MRT and Vostok transponders."
 
 hero:
   name: "Open-Source RC Lap Timing System"
@@ -14,7 +14,7 @@ hero:
     alt: OpenStint timing loop installed across the start/finish line of an outdoor RC track
   actions:
     - theme: brand
-      text: Build the $65 system
+      text: Build your own
       link: /decoder/docs/setup-simple-rtlsdr
     - theme: alt
       text: How it works
@@ -24,8 +24,8 @@ hero:
       link: https://github.com/zsellera/openstint/releases
 
 features:
-  - icon: 💸
-    title: About $65 in hardware
+  - icon: 🔧
+    title: Off-the-shelf hardware
     details: An RTL-SDR dongle, a balun, coax and some wire. No proprietary decoder box.
   - icon: 🎉
     title: Works with your transponders
@@ -72,11 +72,11 @@ The decoder running on a Raspberry Pi with a HackRF One, reading transponders fr
     loading="lazy"></iframe>
 </div>
 
-## Build the $65 system
+## Build your own
 
 Order the parts and lay the loop, then install the software and point your scoring program at it. The step-by-step guide walks you through all of it.
 
 <div class="home-cta">
-  <a class="cta-button brand" href="/decoder/docs/setup-simple-rtlsdr">Build the $65 system →</a>
+  <a class="cta-button brand" href="/decoder/docs/setup-simple-rtlsdr">Build your own →</a>
   <a class="cta-button alt" href="https://www.rctech.net/forum/radio-electronics/1137693-openstint-laptiming-decoder.html">Ask on the forum</a>
 </div>
