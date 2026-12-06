@@ -72,9 +72,23 @@ The decoder running on a Raspberry Pi with a HackRF One, reading transponders fr
     loading="lazy"></iframe>
 </div>
 
+## Tech specs
+
+- **Accuracy:** under 1 ms, but depends on the hardware and the loop layout. The sub-milisecond figure is measured with RTL-SDR on a Raspberry Pi or Linux PC, and a low-noise loop with at least 25 dB of dynamic range. See [timing accuracy](/decoder/docs/timing-accuracy) for details.
+- **Precision:** 1 ms - loop crossing times are reported in milliseconds, internally they are calculated in microseconds.
+- **Detection height:** up to 2× the loop width. With the 30 cm loop recommended for RC, that is up to **60 cm** above the track. This is in ideal conditions, with OpenStint or MyLaps transponders in a non-conductive (bathtub-style) chassis.
+- **Number of cars:** no limit on how many transponders you register. More than **20 transponders** crossing the loop at the same moment are detected and told apart.
+- **Latency:** a passing is reported **250–350 ms** after the last signal from the transponder.
+
 ## Build your own
 
 Order the parts and lay the loop, then install the software and point your scoring program at it. The step-by-step guide walks you through all of it.
+
+A basic system (RTL-SDR dongle, balun, coax, loop wire, resistor and a USB extension) starts around **$65** (plus a laptop). The [build guide](/decoder/docs/setup-simple-rtlsdr) has the full parts list with links and prices.
+
+There is a wide variety of supported transponders, including budget ones.
+
+Clubs can have OpenStint transponders made yourself at a PCB assembly service. That costs about **$250 for 40 transponders**, including typical taxes and shipping. You program and finish them yourself; see [build your own transponders](/decoder/docs/purchase-transponder).
 
 <div class="home-cta">
   <a class="cta-button brand" href="/decoder/docs/setup-simple-rtlsdr">Build your own →</a>
